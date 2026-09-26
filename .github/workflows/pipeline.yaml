@@ -2,7 +2,7 @@ on:
   push:
       branch: [main]
 
-job:
+jobs:
   build:
       run-on: ubuntu-lastest
 
