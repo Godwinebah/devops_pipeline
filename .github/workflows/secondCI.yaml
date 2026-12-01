@@ -1,0 +1,13 @@
+name: Second CI Pipeline
+
+on:
+  push:
+    
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: hello DevPS
+        uses: hello from DevOps second CI pipeline
+        
